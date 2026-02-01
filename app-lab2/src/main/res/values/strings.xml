@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">ListyCity</string>
+    <string name="Cities">sample_text</string>
+    <string name="cities">Cities</string>
+</resources>
