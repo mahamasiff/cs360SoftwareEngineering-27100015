@@ -20,5 +20,5 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "ListyCity"
-include(":app-lab2")
+include(":app-lab3")
  
